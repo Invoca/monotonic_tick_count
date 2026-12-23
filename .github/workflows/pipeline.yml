@@ -7,4 +7,4 @@ permissions:
   contents: read
 jobs:
   tests:
-    uses: Invoca/ruby-test-matrix-workflow/.github/workflows/ruby-test-matrix.yml@32984e861e0f3e3c4a717140c369ae8dea4bbe01 # main
+    uses: Invoca/ruby-test-matrix-workflow/.github/workflows/ruby-test-matrix.yml@9b351d1ab56b51bd5898a93b0740983a18bd460c # main
